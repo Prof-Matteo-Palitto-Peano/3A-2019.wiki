@@ -50,3 +50,22 @@ Generalmente le periferiche per la trasmissione e ricezione di dati come la sche
 1. Il Processore inizia ad eseguire il programma contenuto nel BIOS, il quale verifica il funzionamento delle varie componenti della CPU e delle Periferiche ad esso connesso. Quindi il BIOS procede a trasferire il Sistema Operativo (SO) dalla Memoria di Massa alla RAM e quindi avvia l'esecuzione del SO.
 2. Il SO si occupa quindi di asttivare tutti quei Programmi (Processi) di Sistema per offrire all'UTENTE la completa funzionalita' del Computer.
 3. L'Utente avra' quindi la possibilita' di interagire con il Computer tramite una Shell di Comandi o una Interfaccia Grafica (GUI) e avviare le Applicazioni per le varie funzionalita'.
+
+## Il BIOS (Basic Input Output System)
+E' Il programma di avvio del Computer, normalmente contenuto in una ROM (Read Only Memory).
+
+La ROM, come la RAM, e' collegata in modo **diretto** al Processore e quindi le istruzioni contenute nel BIOS possono essere eseguite. Inoltre la ROM non perde il suo contenuto allo spegnimento del computer e quindi il BIOS puo' essere eseguito immediatamente all'accensione.
+
+La ROM contenente il BIOS e' fisicamente collocate sulla Motherboard, insieme al Processore, alla RAM tra le altre cose.
+
+Il BIOS e' quindi fornito dall'azienda che costruisce la Motherboard ed e' responsabile della configurazione iniziale delle componenti montate sulla Motherboard e i test di verifiche del loro corretto funzionamento.
+
+Inoltre il BIOS e' in grado di fare tutte quelle operazioni di **base** per l'accesso alle periferica di Input e di Output. Quindi e' in grado di leggere per esempio i tasti premuti dall'utente da tastiera e di visualizzare immagini sullo schermo del Computer.
+
+Le funzionalita' offerte all'utente dal BIOS sono molto limitate e pertanto non sufficienti per un uso **completo** del computer.
+
+E' quindi responsibilita' del BIOS di andare a prelevare il Sistema Operativo dalla Memoria di Massa e trasferirlo nella Memoria di Sistema (RAM) dove verra' quindi eseguito.
+
+Il Sistema Operativo usera' quelle funzionalita di **base** offerte dal BIOS. Se il Sistema Operativo deve accedere ai pulsanti della tastiera, lo fara' usando tramite una richiesta al BIOS. Il BIOS ha quindi anche una funzione di traduzione delle richieste dal Sistema Operativo per accedere alle varie parti Hardware del computer (vedi le periferiche).
+
+## Il Sistema Operativo
