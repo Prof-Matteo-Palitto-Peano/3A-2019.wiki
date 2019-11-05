@@ -34,4 +34,19 @@ Lo stesso Hardware può eseguire Software completamente diversi così la "stessa
 # La Central Processing Unit (CPU)
 1. La parte centrale della CPU e' il **PROCESSORE** che ha il compito di eseguire le istruzioni del SW
 2. Il Processore e' collegato direttamente alla **MEMORIA di SISTEMA** (RAM) che contiene i Programmi (SW) in esecuzione. La RAM ha la particolarita' di essere molto veloce il che aiuta il Processore nell'escuzione veloce delle istruzioni in essa contenuta, ma una volta spento il Computer ne perde il contenuto.
-3. Mentre la RAM perde il suo contenuto quando il computer viene spento la **MEMORIA di MASSA**, pur essendo molto piu' lenta della RAM la mantiene. La **MEMORIA di MASSA** e' quindi utilizzare per contenere tutti i programmi che possono essere eventualmente eseguiti dal Computer.
+3. Mentre la RAM perde il suo contenuto quando il computer viene spento la **MEMORIA di MASSA**, pur essendo molto piu' lenta della RAM, mantiene il suo contenuto. La **MEMORIA di MASSA** e' quindi utilizzare per contenere tutti i programmi che possono essere eventualmente eseguiti dal Computer. La **MEMORIA di MASSA** non e' collegata al Processore direttamente, ma tramite una interfaccia, non puo' quindi essere usata direttamente per l'escuzioni dei programmi.
+4. IL **BIOS** che come la RAM e' collegata direttamente alla CPU e quindi contiene un programma che viene eseguito dalla CPU, ma come la Memoria di Massa mantiene il suo contenuto anche se il computer viene spento. E' usata per contenere il Programma di Avvio del Computer.
+
+# Le Periferiche
+Chiamate cosi' per distinguerle dalla parte **centrale** (CPU), non hanno un collegamento **diretto** con la CPU, ma necessitano di una **interfaccia** che si interpone. Le interfaccie piu' comuni sono USB, BLUTOOTH, SCASI, SATA...
+## Le Periferiche di INPUT
+Sono quelle parti del computer che servono a inserire i dati nel computer come la TASTIERA, il MOUSE, il MICROFONO, il JOYSTICK, lo SCANNER...
+## Le Periferiche di OUTPUT
+Sono quelle parti del computer che permettono di comunicare all'UTENTE il risultato dell'esecuzione del Programma come lo SCHERMO, gli ALTOPARLANTI, la STAMPANTE...
+## Le Periferiche di INPUT/OUTPUT
+Generalmente le periferiche per la trasmissione e ricezione di dati come la scheda di WIFI, la scheda della LAN (Ethernet)...
+
+# Sequenza di Avvio di un Computer
+1. Il Processore inizia ad eseguire il programma contenuto nel BIOS, il quale verifica il funzionamento delle varie componenti della CPU e delle Periferiche ad esso connesso. Quindi il BIOS procede a trasferire il Sistema Operativo (SO) dalla Memoria di Massa alla RAM e quindi avvia l'esecuzione del SO.
+2. Il SO si occupa quindi di asttivare tutti quei Programmi (Processi) di Sistema per offrire all'UTENTE la completa funzionalita' del Computer.
+3. L'Utente avra' quindi la possibilita' di interagire con il Computer tramite una Shell di Comandi o una Interfaccia Grafica (GUI) e avviare le Applicazioni per le varie funzionalita'.
