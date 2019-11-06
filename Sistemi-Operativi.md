@@ -70,6 +70,14 @@ Il Sistema Operativo usera' quelle funzionalita di **base** offerte dal BIOS. Se
 
 ## Il Sistema Operativo
 A differenza del BIOS il Sistema Operativo contiene tutti quei programmi per un uso completo del Computer.
+
+Le funzioni fondamentali di un SO sono:
+1. La gestione e l'organizzazione della Memoria di Massa (File System)
+2. Il trasferimento dei programmi dalla Memoria di Massa alla RAM per la loro esecuzione (caricare il programma)
+3. La gestione e l'esecuzione dei programmi (Scheduler)
+4. La gestione delle risorse Hardware (I programmi per accedere alle risorse HW fanno le richieste al SO che poi vi accede per loro conto)
+5. Un interfaccia Utente che dia la possibilita' all'utente di interagire con il Computer
+
 Esistono vari tipi di Sistemi Operativi, a seconda delle funzionalita' offerte agli utenti che si traduce nella complessita' e dimensione del codice che lo costituisce.
 
 ### Multi Utente
@@ -78,3 +86,12 @@ A differenza dei SO mono-utenti, un SO multi-utente offre tutte quelle funzional
 Il fatto che ci siano piu' utenti che usano il Computer, implica che ce ne sara' uno in particolare che gestisce la manutenzione del Computer stesso. Affinche' questo Gestore/Amministratore abbia la possibilita' di manuntenere e apportare modifiche al Computer stesso, dovra' avere dei privilegi particolari che un utente normale non dovrebbe avere.
 
 In oltre, visto che alcuni utenti potrebbero avere la necessita' di collaborare tra loro, i SO multi-utente offrono la gestione di **gruppi**, cosi' che alcuni files potrebbero essere condivisi tra i membri del gruppo.
+
+### Multi Processing
+Normalmente l'esecuzione di un programma lo si puo' pensare come una sequenza di istruzioni che devono essere eseguite su dei dati.
+
+Una volta il programma termina la sua funzione/elaborazione esce dando la possibilita' all'utente di avviare un altro programma.
+
+Ci sono situazioni in cui un utente puo' voler usare piu' programmi contemporaneamente, oppure, in un SO Multi-User piu' utenti collegati contemporaneamente allo stesso computer (tramite terminali), fanno richieste in modo contemporaneao e richiedono l'esecuzioni di diversi programmi contemporaneamente.
+
+I SO che offrono queste possibilita' sono chiamati Multi-Processing, e devono poter gestire la condivisione delle risorse comuni (Processore, RAM, Memoria di Massa...) affinche' ogni Programma possa essere avere la disponibilita' delle risorse che necessita.
