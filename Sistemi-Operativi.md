@@ -78,6 +78,39 @@ Le funzioni fondamentali di un SO sono:
 4. La gestione delle risorse Hardware (I programmi per accedere alle risorse HW fanno le richieste al SO che poi vi accede per loro conto)
 5. Un interfaccia Utente che dia la possibilita' all'utente di interagire con il Computer
 
+### File System
+La memorizzazione dell'informazione nella Memoria di Massa viene gestita e organizzata in una struttura gerarchica (ad albero rovesciato) di **files**.
+
+Il **file** (Documento) e' una sequenza di 1 e 0 che rappresentano un informazione (programma e/o dati).
+
+La **Memoria di Massa** e' il **supporto** fisico in cui queste informazioni vengono memorizzate e organizzate.
+
+Come nel mondo fisico/cartaceo i documenti sono organizzati in cartelle e le cartelle sono raccolte in armadietti che a loro volta sono raccolti in stanze... cosi' da facilitarne l'accesso quando serveno, nello stesso modo i files (documenti elettronici) sono organizzati in cartelle e sotto-cartelle realizzando cosi' una struttura ad **albero rovesciato**.
+
+Il **File System** e' il **"sistema"** per gestire, organizzare e accedere ai vari **Files**
+
+### Trasferimento dell'informazione dalla Memoria di Massa alla RAM
+Come accennato precedentemente, affinche' il Processore possa accedre alle istruzioni e ai dati, questi devono trovarsi nella RAM.
+
+Ma la RAM, che tra l'altro ha dimensioni limitate, non mantiene il suo contenuto una volta il Computer viene spento.
+
+Affinche' la RAM contenga le informazioni a cui il Processore deve poter accedere, prima o poi e' necessario trasferirle dalla Memoria di Massa, che le ha ritenute anche dopo lo spegnimento del Computer, e la RAM.
+
+Inoltre queste informazioni possono essere contenute in Files differenti e dovranno essere accomodote in RAM in modo da non sovrascrivere una informazione da un altra.
+
+Il SO deve poter accedere quindi al File System e trasferire le informazioni, gestendo lo spazio disponibile nella RAM.
+
+### Scheduler
+Quando i vari Programmi si trovano in RAM, e' il SO (sotto indicazione dell'utente) che determina l'esecuzione di un programma piuttost di un altro.
+
+Oltre ai programmi utente, ricordiamo che in RAM ci sono tutti quei programmi (di sistema) che costituiscono il SO, e l'esecuzione del programma utente deve poter lasciare del tempo per eseguire le operazioni del SO stesso.
+
+### Gestione delle risorse comuni
+Il File System (Memoria di Massa), la RAM, il Processore, le periferiche... sono risorse che i vari programmi devono poter accedere.
+
+Il SO si occupa della gestione delle varie risorse, e riceve le richieste di accesso dai programmi, vi accede per conto loro e quindi restituisce il risultato dell'avvenuto accesso.
+
+## Tipi di Sistemi Operativi
 Esistono vari tipi di Sistemi Operativi, a seconda delle funzionalita' offerte agli utenti che si traduce nella complessita' e dimensione del codice che lo costituisce.
 
 ### Multi Utente
