@@ -20,22 +20,22 @@ Come il cervello che è costituito da una parte **materiale** (i neuroni) ed una
 ### Hardware (Hard + Ware significa la PARTE + DURA) in breve HW
 E' l'insieme di tutti i circuiti (motherboard, Processore, memoria...) e le parti meccaniche (il case, l'hard disk, il DVD drive, tastiera, mouse, schermo, i connettori...).
 
-### Software (Soft + Ware significa la PARTE + SOFFICE) in breve SW che in Italiano si dice Programmi
+### Software (Soft + Ware significa la PARTE + SOFFICE) in breve SW, (in Italiano si parla di Programmi)
 E' l'insieme di **istruzioni** e **dati** che determinano la funzionalità del computer.
 
 L'**Hardware** senza il **Software** non ha nessun utilizzo, così il **Software** non può' funzionare senza l'**Hardware**.
 
-Lo stesso Hardware può eseguire Software completamente diversi così la "stessa" macchina può assumere a funzionalità completamente differenti (word processor, e videogioco...).
+Lo stesso Hardware può eseguire Software completamente diversi così la "stessa" macchina può assumere funzionalità completamente differenti (word processor, videogioco...).
 
 ## Le funzioni delle componenti principali dell'Hardware
 1. La Central Processing Unit (CPU) - E' la parte centrale del Computer che contiene ed esegue la parte SoftWare
-2. Le Periferiche - Tutte quelle parti che servono aall'interazione tra **UTENTE** e **Computer** come la Tastiera, il mouse, gli altoparlanti, il microfono, la webcam, la stampante....
+2. Le Periferiche - Tutte quelle parti che servono all'interazione tra **UTENTE** e **Computer** come la Tastiera, il mouse, gli altoparlanti, il microfono, la webcam, la stampante....
 
 # La Central Processing Unit (CPU)
-1. La parte centrale della CPU e' il **PROCESSORE** che ha il compito di eseguire le istruzioni del SW
-2. Il Processore e' collegato direttamente alla **MEMORIA di SISTEMA** (RAM) che contiene i Programmi (SW) in esecuzione. La RAM ha la particolarita' di essere molto veloce il che aiuta il Processore nell'escuzione veloce delle istruzioni in essa contenuta, ma una volta spento il Computer ne perde il contenuto.
-3. Mentre la RAM perde il suo contenuto quando il computer viene spento la **MEMORIA di MASSA**, pur essendo molto piu' lenta della RAM, mantiene il suo contenuto. La **MEMORIA di MASSA** e' quindi utilizzare per contenere tutti i programmi che possono essere eventualmente eseguiti dal Computer. La **MEMORIA di MASSA** non e' collegata al Processore direttamente, ma tramite una interfaccia, non puo' quindi essere usata direttamente per l'escuzioni dei programmi.
-4. IL **BIOS** che come la RAM e' collegata direttamente alla CPU e quindi contiene un programma che viene eseguito dalla CPU, ma come la Memoria di Massa mantiene il suo contenuto anche se il computer viene spento. E' usata per contenere il Programma di Avvio del Computer.
+1. Il componente principale della CPU e' il **PROCESSORE** che ha il compito di eseguire le istruzioni del SW
+2. Il Processore e' collegato direttamente alla **MEMORIA di SISTEMA** (RAM) che contiene i Programmi (SW) in esecuzione. La RAM ha la particolarita' di essere molto veloce il che aiuta il Processore nell'escuzione veloce delle istruzioni in essa contenuta, ma una volta spento il Computer, perde il suo contenuto.
+3. Mentre la RAM perde il suo contenuto quando il computer viene spento la **MEMORIA di MASSA**, pur essendo molto piu' lenta della RAM, mantiene il suo contenuto. La **MEMORIA di MASSA** e' quindi utilizzata per contenere tutti i programmi che possono essere eventualmente eseguiti dal Computer. La **MEMORIA di MASSA** non e' collegata al Processore direttamente, ma tramite una interfaccia, non puo' quindi essere usata direttamente per l'escuzioni dei programmi.
+4. IL **BIOS** e' contenuto normalente nella ROM. Come la RAM, la ROM e' collegata direttamente alla CPU e quindi contiene un programma (il BIOS) che viene eseguito dalla CPU, ma come la Memoria di Massa mantiene il suo contenuto anche se il computer viene spento. La ROM e' usata per contenere il Programma di Avvio del Computer appunto il BIOS.
 
 # Le Periferiche
 Chiamate cosi' per distinguerle dalla parte **centrale** (CPU), non hanno un collegamento **diretto** con la CPU, ma necessitano di una **interfaccia** che si interpone. Le interfaccie piu' comuni sono USB, BLUTOOTH, SCASI, SATA...
@@ -47,8 +47,8 @@ Sono quelle parti del computer che permettono di comunicare all'UTENTE il risult
 Generalmente le periferiche per la trasmissione e ricezione di dati come la scheda di WIFI, la scheda della LAN (Ethernet)...
 
 # Sequenza di Avvio di un Computer
-1. Il Processore inizia ad eseguire il programma contenuto nel BIOS, il quale verifica il funzionamento delle varie componenti della CPU e delle Periferiche ad esso connesso. Quindi il BIOS procede a trasferire il Sistema Operativo (SO) dalla Memoria di Massa alla RAM e quindi avvia l'esecuzione del SO.
-2. Il SO si occupa quindi di asttivare tutti quei Programmi (Processi) di Sistema per offrire all'UTENTE la completa funzionalita' del Computer.
+1. Il Processore inizia ad eseguire il programma contenuto nel BIOS, il quale verifica il funzionamento delle varie componenti della CPU e delle Periferiche. Quindi il BIOS procede a trasferire il Sistema Operativo (SO) dalla Memoria di Massa alla RAM e quindi avvia l'esecuzione del SO.
+2. Il SO si occupa di avviare tutti quei Programmi (Processi) di Sistema per offrire all'UTENTE la completa funzionalita' del Computer.
 3. L'Utente avra' quindi la possibilita' di interagire con il Computer tramite una Shell di Comandi o una Interfaccia Grafica (GUI) e avviare le Applicazioni per le varie funzionalita'.
 
 ## Il BIOS (Basic Input Output System)
@@ -64,9 +64,9 @@ Inoltre il BIOS e' in grado di fare tutte quelle operazioni di **base** per l'ac
 
 Le funzionalita' offerte all'utente dal BIOS sono molto limitate e pertanto non sufficienti per un uso **completo** del computer.
 
-E' quindi responsibilita' del BIOS di andare a prelevare il Sistema Operativo dalla Memoria di Massa e trasferirlo nella Memoria di Sistema (RAM) dove verra' quindi eseguito.
+E' quindi responsibilita' del BIOS di andare a prelevare il Sistema Operativo dalla Memoria di Massa e trasferirlo nella Memoria di Sistema (RAM), dove verra' eseguito.
 
-Il Sistema Operativo usera' quelle funzionalita di **base** offerte dal BIOS. Se il Sistema Operativo deve accedere ai pulsanti della tastiera, lo fara' usando tramite una richiesta al BIOS. Il BIOS ha quindi anche una funzione di traduzione delle richieste dal Sistema Operativo per accedere alle varie parti Hardware del computer (vedi le periferiche).
+Il Sistema Operativo usera' quelle funzionalita di **base** offerte dal BIOS. Se, per esempio, il Sistema Operativo deve accedere ai pulsanti della tastiera, lo fara' tramite una richiesta al BIOS. Il BIOS ha quindi anche una funzione di traduzione delle richieste dal Sistema Operativo per accedere alle varie parti Hardware del computer (vedi le periferiche).
 
 ## Il Sistema Operativo
 A differenza del BIOS il Sistema Operativo contiene tutti quei programmi per un uso completo del Computer.
@@ -85,37 +85,41 @@ Il **file** (Documento) e' una sequenza di 1 e 0 che rappresentano un informazio
 
 La **Memoria di Massa** e' il **supporto** fisico in cui queste informazioni vengono memorizzate e organizzate.
 
-Come nel mondo fisico/cartaceo i documenti sono organizzati in cartelle e le cartelle sono raccolte in armadietti che a loro volta sono raccolti in stanze... cosi' da facilitarne l'accesso quando serveno, nello stesso modo i files (documenti elettronici) sono organizzati in cartelle e sotto-cartelle realizzando cosi' una struttura ad **albero rovesciato**.
+Come nel mondo fisico/cartaceo dove i documenti sono organizzati in cartelle, e le cartelle sono raccolte in armadietti, che a loro volta sono raccolti in stanze... cosi' da facilitarne l'accesso quando serveno, nello stesso modo i files (documenti elettronici) sono organizzati in cartelle e sotto-cartelle, realizzando cosi' una struttura ad **albero rovesciato**.
 
-Il **File System** e' il **"sistema"** per gestire, organizzare e accedere ai vari **Files**
+Il **File System** e' il **"sistema"** per gestire, organizzare, e accedere ai vari **Files**
 
 ### Trasferimento dell'informazione dalla Memoria di Massa alla RAM
 Come accennato precedentemente, affinche' il Processore possa accedre alle istruzioni e ai dati, questi devono trovarsi nella RAM.
 
 Ma la RAM, che tra l'altro ha dimensioni limitate, non mantiene il suo contenuto una volta il Computer viene spento.
 
-Affinche' la RAM contenga le informazioni a cui il Processore deve poter accedere, prima o poi e' necessario trasferirle dalla Memoria di Massa, che le ha ritenute anche dopo lo spegnimento del Computer, e la RAM.
+Affinche' la RAM contenga le informazioni a cui il Processore deve poter accedere, prima o poi e' necessario trasferirle dalla Memoria di Massa, che le ha ritenute anche dopo lo spegnimento del Computer, alla RAM.
 
-Inoltre queste informazioni possono essere contenute in Files differenti e dovranno essere accomodote in RAM in modo da non sovrascrivere una informazione da un altra.
+Inoltre queste informazioni possono essere contenute in Files differenti e dovranno essere accomodote in RAM in modo da non sovrascrivere una informazione con un altra.
 
 Il SO deve poter accedere quindi al File System e trasferire le informazioni, gestendo lo spazio disponibile nella RAM.
 
 ### Scheduler
-Quando i vari Programmi si trovano in RAM, e' il SO (sotto indicazione dell'utente) che determina l'esecuzione di un programma piuttost di un altro.
+Quando i vari Programmi si trovano in RAM, e' il SO, sotto indicazione dell'utente, che determina l'esecuzione di un programma piuttosto che un altro.
 
 Oltre ai programmi utente, ricordiamo che in RAM ci sono tutti quei programmi (di sistema) che costituiscono il SO, e l'esecuzione del programma utente deve poter lasciare del tempo per eseguire le operazioni del SO stesso.
 
 ### Gestione delle risorse comuni
 Il File System (Memoria di Massa), la RAM, il Processore, le periferiche... sono risorse che i vari programmi devono poter accedere.
 
-Il SO si occupa della gestione delle varie risorse, e riceve le richieste di accesso dai programmi, vi accede per conto loro e quindi restituisce il risultato dell'avvenuto accesso.
+Il SO si occupa della gestione delle varie risorse, e riceve le richieste di accesso dai programmi, vi accede per conto loro, e quindi restituisce il risultato dell'avvenuto accesso.
 
 ### Interfaccia Utente
-L'utente per poter interagire con il Computer il SO offre degli strumenti di INPUT per ricevere infromazioni dall'utente (vedi tastiera, mouse...) e di OUTPUT (vedi schermo, altoparlanti...) per conmunicare informazioni all'utente.
+L'Interfaccia Utente permette all'utente di interagire con il Computer.
+
+Il SO offre degli strumenti di INPUT per ricevere infromazioni dall'utente (vedi tastiera, mouse...) e di OUTPUT (vedi schermo, altoparlanti...) per conmunicare informazioni all'utente.
 
 Normalmente vi sono 2 tipi di interfaccie utente:
 1. Interfaccia a **linea di comando** (Shell), dove l'utente interagisce scrivendo i vari comandi in modo testuale e riceve comunicazioni dal SO/Programmi in modo testuale sullo schermo.
-2. Interfaccia **Grafica** (GUI), dove solitamente viene usata la metafora della scrivania (Desktop) per avere una rappresentazione grafica e la selezione degli oggetti sulla scrivania corrispondono ai comandi che l'utente intende impartire al Computer.
+2. Interfaccia **Grafica** (GUI), dove solitamente viene usata la metafora della scrivania (Desktop) per avere una rappresentazione grafica.
+
+La selezione degli oggetti sulla scrivania corrispondono ai comandi che l'utente intende impartire al Computer.
 
 ## Tipi di Sistemi Operativi
 Esistono vari tipi di Sistemi Operativi, a seconda delle funzionalita' offerte agli utenti che si traduce nella complessita' e dimensione del codice che lo costituisce.
