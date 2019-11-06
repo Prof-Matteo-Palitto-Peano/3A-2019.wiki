@@ -110,6 +110,13 @@ Il File System (Memoria di Massa), la RAM, il Processore, le periferiche... sono
 
 Il SO si occupa della gestione delle varie risorse, e riceve le richieste di accesso dai programmi, vi accede per conto loro e quindi restituisce il risultato dell'avvenuto accesso.
 
+### Interfaccia Utente
+L'utente per poter interagire con il Computer il SO offre degli strumenti di INPUT per ricevere infromazioni dall'utente (vedi tastiera, mouse...) e di OUTPUT (vedi schermo, altoparlanti...) per conmunicare informazioni all'utente.
+
+Normalmente vi sono 2 tipi di interfaccie utente:
+1. Interfaccia a **linea di comando** (Shell), dove l'utente interagisce scrivendo i vari comandi in modo testuale e riceve comunicazioni dal SO/Programmi in modo testuale sullo schermo.
+2. Interfaccia **Grafica** (GUI), dove solitamente viene usata la metafora della scrivania (Desktop) per avere una rappresentazione grafica e la selezione degli oggetti sulla scrivania corrispondono ai comandi che l'utente intende impartire al Computer.
+
 ## Tipi di Sistemi Operativi
 Esistono vari tipi di Sistemi Operativi, a seconda delle funzionalita' offerte agli utenti che si traduce nella complessita' e dimensione del codice che lo costituisce.
 
