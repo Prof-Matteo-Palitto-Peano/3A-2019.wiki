@@ -69,3 +69,12 @@ E' quindi responsibilita' del BIOS di andare a prelevare il Sistema Operativo da
 Il Sistema Operativo usera' quelle funzionalita di **base** offerte dal BIOS. Se il Sistema Operativo deve accedere ai pulsanti della tastiera, lo fara' usando tramite una richiesta al BIOS. Il BIOS ha quindi anche una funzione di traduzione delle richieste dal Sistema Operativo per accedere alle varie parti Hardware del computer (vedi le periferiche).
 
 ## Il Sistema Operativo
+A differenza del BIOS il Sistema Operativo contiene tutti quei programmi per un uso completo del Computer.
+Esistono vari tipi di Sistemi Operativi, a seconda delle funzionalita' offerte agli utenti che si traduce nella complessita' e dimensione del codice che lo costituisce.
+
+### Multi Utente
+A differenza dei SO mono-utenti, un SO multi-utente offre tutte quelle funzionalita' che permettono a piu' utenti di usare il Computer. Questo implica che le modifiche apportate da un utente non influiscano l'uso del computer da un altro utente.
+
+Il fatto che ci siano piu' utenti che usano il Computer, implica che ce ne sara' uno in particolare che gestisce la manutenzione del Computer stesso. Affinche' questo Gestore/Amministratore abbia la possibilita' di manuntenere e apportare modifiche al Computer stesso, dovra' avere dei privilegi particolari che un utente normale non dovrebbe avere.
+
+In oltre, visto che alcuni utenti potrebbero avere la necessita' di collaborare tra loro, i SO multi-utente offrono la gestione di **gruppi**, cosi' che alcuni files potrebbero essere condivisi tra i membri del gruppo.
