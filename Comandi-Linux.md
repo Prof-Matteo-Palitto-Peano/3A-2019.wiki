@@ -8,4 +8,4 @@ lista contenuto della cartella specificata
 * `ls -a` OPZIONE **-a** lista anche i file nascosti
 * `ls -l` OPZIONE **-l** stampa dettagliata dei file
 
-[read](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html#sect_08_02_01)
+il comando [read](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html#sect_08_02_01)
